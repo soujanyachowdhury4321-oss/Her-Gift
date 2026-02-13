@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You 🌸</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container fade-block">
+
+  <h1 class="title">Hey You 🌸</h1>
+  <p class="subtitle">I made something just for you</p>
+
+  <button id="themeBtn">Switch Theme 🎨</button>
+  <button id="musicBtn">🔊 Play Music</button>
+
+  <audio id="bgMusic" loop>
+    <source src="assets/Naazni.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- QUESTION -->
+  <div id="question">
+    <p class="subtitle">You wanna see?</p>
+    <button id="yesBtn">Yes</button>
+    <button id="noBtn">No</button>
+  </div>
+
+  <!-- NO MESSAGE -->
+  <div id="noMessage" class="hidden fade-block">
+    <p>You said no… but I know you’re curious 😄🌸</p>
+  </div>
+
+  <!-- FLOWERS FIRST PAGE -->
+  <div class="red-roses" id="rosesBlock">
+    <img src="assets/lovee.png" class="rose rr1">
+    <img src="assets/love2.png" class="rose rr2">
+    <img src="assets/love3.png" class="rose rr3">
+    <img src="assets/love4.png" class="rose rr4">
+    <img src="assets/love5.png" class="rose rr5">
+  </div>
+
+  <!-- SECRET WORD -->
+  <div id="secretBox" class="hidden fade-block">
+    <p>Enter secret word 🔐</p>
+    <input type="password" id="secretInput">
+    <button id="unlockBtn">Unlock</button>
+  </div>
+
+  <!-- PIN PAGE -->
+  <div id="pinBox" class="hidden fade-block">
+    <p>Enter PIN 💗</p>
+    <input type="password" id="pinInput">
+    <button id="pinBtn">Open</button>
+  </div>
+
+  <!-- FINAL FLOWERS -->
+  <div class="bouquet hidden" id="bouquet">
+    <div class="polaroid">
+      <img src="assets/love.png" class="love-img">
+      <div class="caption">For You 🌸</div>
+    </div>
+  </div>
+
+  <!-- MESSAGE -->
+  <div id="message" class="hidden fade-block">
+    <p id="typeText"></p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
